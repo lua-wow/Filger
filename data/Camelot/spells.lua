@@ -225,6 +225,19 @@ local data = {
         [20164] = CreateSpellPriority(5),    -- Seal of Justice
         [1311649] = CreateSpellPriority(5),  -- Seal of Fury (Rank 1)
         [1311656] = CreateSpellPriority(5),  -- Seal of Fury (Rank 2)
+        [20163] = CreateSpellPriority(5),    -- Seal of Fury (Rank 3)
+        [20419] = CreateSpellPriority(5),    -- Seal of Fury (Rank 4)
+        [20421] = CreateSpellPriority(5),    -- Seal of Fury (Rank 5)
+        [20422] = CreateSpellPriority(5),    -- Seal of Fury (Rank 6)
+        [20423] = CreateSpellPriority(5),    -- Seal of Fury (Rank 7)
+
+        -- Unsealed Wrath
+        [1311701] = CreateSpellPriority(5),  -- Echo of Fury
+        [1311703] = CreateSpellPriority(5),  -- Echo of Command
+        [1311704] = CreateSpellPriority(5),  -- Echo of Righteousness
+        [1311705] = CreateSpellPriority(5),  -- Echo of Justice
+        [1328198] = CreateSpellPriority(5),  -- Echo of Light
+        [1328206] = CreateSpellPriority(5),  -- Echo of Wisdom
 
         -- Cooldowns and procs
         [20216] = CreateSpellPriority(5),    -- Divine Favor
