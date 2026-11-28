@@ -36,6 +36,9 @@ local data = {
         CreateSpellCooldown(407788),  -- Avenging Wrath
         CreateSpellCooldown(20216),   -- Divine Favor
         CreateSpellCooldown(407804),  -- Divine Sacrifice
+        CreateSpellCooldown(633),     -- Lay on Hands (Rank 1)
+        CreateSpellCooldown(2800),    -- Lay on Hands (Rank 2)
+        CreateSpellCooldown(10310),   -- Lay on Hands (Rank 3)
         CreateSpellCooldown(20066),   -- Repentance
         CreateSpellCooldown(1310994), -- Swift Judgement
         CreateSpellCooldown(1311015), -- Templar's Bulwark
@@ -52,6 +55,14 @@ local data = {
         CreateSpellCooldown(15487),   -- Silence
     },
     ["ROGUE"] = {
+        CreateSpellCooldown(2094),    -- Blind
+        CreateSpellCooldown(5277),    -- Evasion
+        CreateSpellCooldown(1856),    -- Vanish (Rank 1)
+        CreateSpellCooldown(1857),    -- Vanish (Rank 2)
+        CreateSpellCooldown(1285372), -- Vanish (Rank 3)
+        CreateSpellCooldown(2983),    -- Sprint (Rank 1)
+        CreateSpellCooldown(8696),    -- Sprint (Rank 2)
+        CreateSpellCooldown(11305),   -- Sprint (Rank 3)
         CreateSpellCooldown(13750),   -- Adrenaline Rush
         CreateSpellCooldown(13877),   -- Blade Flurry
         CreateSpellCooldown(14177),   -- Cold Blood

@@ -208,6 +208,10 @@ local data = {
         CreateSpellCooldown(498),     -- Divine Protection
         CreateSpellCooldown(642),     -- Divine Shield
         CreateSpellCooldown(633),     -- Lay on Hands (Rank 1)
+        CreateSpellCooldown(2800),    -- Lay on Hands (Rank 2)
+        CreateSpellCooldown(10310),   -- Lay on Hands (Rank 3)
+        CreateSpellCooldown(27154),   -- Lay on Hands (Rank 4)
+        CreateSpellCooldown(48788),   -- Lay on Hands (Rank 5)
         CreateSpellCooldown(1022),    -- Hand of Protection (Rank 1)
         CreateSpellCooldown(1044),    -- Hand of Freedom
         CreateSpellCooldown(6940),    -- Hand of Sacrifice

@@ -80,7 +80,9 @@ local data = {
         -- General
         CreateSpellCooldown(498),    -- Divine Protection
         CreateSpellCooldown(642),    -- Divine Shield
-        CreateSpellCooldown(633),    -- Lay on Hands
+        CreateSpellCooldown(633),    -- Lay on Hands (Rank 1)
+        CreateSpellCooldown(2800),   -- Lay on Hands (Rank 2)
+        CreateSpellCooldown(10310),  -- Lay on Hands (Rank 3)
 
         CreateSpellCooldown(853),    -- Hammer of Justice (Rank 1)
         CreateSpellCooldown(5588),   -- Hammer of Justice (Rank 2)
