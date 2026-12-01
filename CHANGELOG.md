@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [5.7.0] - 2026-12-01
+
 ### Added
 
 -   Classic Forever player auras: class buffs, defensives and procs, including Seal of Fury ranks and Unsealed Wrath echoes
