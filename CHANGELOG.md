@@ -7,6 +7,23 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+-   Classic Forever player auras: class buffs, defensives and procs, including Seal of Fury ranks and Unsealed Wrath echoes
+-   Classic Forever Lay on Hands and Rogue cooldowns (Blind, Evasion, Vanish, Sprint)
+-   Fuel on the Fire to Brewmaster player auras
+-   Trinket proc and on-use buffs in Classic Era and Classic Forever player auras
+-   Enchant proc buffs in Classic Era and Classic Forever player auras
+
+### Changed
+
+-   Blacklists cover more raid buff ranks (Blessing of Might/Wisdom, Divine Spirit) and Classic Forever-only IDs
+
+### Fixed
+
+-   Lay on Hands cooldown not shown when cast above Rank 1 on Vanilla, TBC and Wrath
+-   Classic Forever Berserking spell ID
+
 ## [5.6.0] - 2026-11-04
 
 ### Added
