@@ -129,6 +129,16 @@ local data = {
         [1230942] = CreateSpellPriority(5),  -- Heart of Light
         [1230944] = CreateSpellPriority(5),  -- Sir Dornel's Didgeridoo
         [1231874] = CreateSpellPriority(5),  -- Abandoned Experiment
+
+        -- Enchants: procs
+        [7423] = CreateSpellPriority(5),     -- Minor Absorption (Enchant Chest - Minor Absorption)
+        [7447] = CreateSpellPriority(5),     -- Lesser Absorption (Enchant Chest - Lesser Absorption)
+        [7848] = CreateSpellPriority(5),     -- Absorption (Imbue Chest - Absorb)
+        [20007] = CreateSpellPriority(5),    -- Holy Strength (Crusader)
+        [1231124] = CreateSpellPriority(5),  -- Righteous Strength (Grand Crusader)
+        [1231138] = CreateSpellPriority(5),  -- Righteous Fire (Grand Arcanist)
+        [1231162] = CreateSpellPriority(5),  -- Righteous Blasting (Grand Sorcerer)
+        [1232169] = CreateSpellPriority(5),  -- Righteous Inquisition (Grand Inquisitor)
     },
 }
 

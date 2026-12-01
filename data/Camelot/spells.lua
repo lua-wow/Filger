@@ -494,6 +494,25 @@ local data = {
         [1302264] = CreateSpellPriority(5),  -- Vigilant (Vigilance Charm)
         [1302356] = CreateSpellPriority(5),  -- Magnetize (Counterattack Lodestone)
         [1302875] = CreateSpellPriority(5),  -- Photosynthesized (Mysticbloom Seed)
+
+        -- Enchants: procs
+        [7423] = CreateSpellPriority(5),     -- Minor Absorption (Enchant Chest - Minor Absorption)
+        [7447] = CreateSpellPriority(5),     -- Lesser Absorption (Enchant Chest - Lesser Absorption)
+        [7848] = CreateSpellPriority(5),     -- Absorption (Imbue Chest - Absorb)
+        [1249073] = CreateSpellPriority(5),  -- Absorption (Enchant Chest - Absorption)
+        [20007] = CreateSpellPriority(5),    -- Holy Strength (Crusader)
+        [1231124] = CreateSpellPriority(5),  -- Righteous Strength (Grand Crusader)
+        [1231138] = CreateSpellPriority(5),  -- Righteous Fire (Grand Arcanist)
+        [1231162] = CreateSpellPriority(5),  -- Righteous Blasting (Grand Sorcerer)
+        [1232169] = CreateSpellPriority(5),  -- Righteous Inquisition (Grand Inquisitor)
+        [1299796] = CreateSpellPriority(5),  -- Insight (Enchant Weapon - Insight)
+        [1248808] = CreateSpellPriority(5),  -- Revelation (Mage)
+        [1323377] = CreateSpellPriority(5),  -- Revelation (Priest)
+        [1323392] = CreateSpellPriority(5),  -- Revelation (Warlock)
+        [1323400] = CreateSpellPriority(5),  -- Revelation (Druid)
+        [1323410] = CreateSpellPriority(5),  -- Revelation (Hunter)
+        [1323418] = CreateSpellPriority(5),  -- Revelation (Shaman)
+        [1323419] = CreateSpellPriority(5),  -- Revelation (Paladin)
     },
 }
 
