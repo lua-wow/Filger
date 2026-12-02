@@ -54,6 +54,17 @@ One `Filger.toc` serves every client (`## Interface: 11509, 20506, 38002, 50504,
 - After moving IDs, `lua tests/dump.lua | diff before.txt -` must be empty unless the change is
   intended; in game, compare `/filger dump`.
 
+## Spell data
+
+- An aura listed for both Era and Forever goes in `data/shared/spells.lua`, inside the
+  `if EXPANSION == LE.Classic` block. One that only one of them lists stays in `data/Vanilla/` or
+  `data/Camelot/`: both are expansion 0, and Forever's DB2 also has Era-only (SoD, remastered) IDs.
+- Gate whole tables with `if` blocks, not rows: `In(...) and CreateSpellPriority(...)` would
+  store `false`.
+- Extend a range past `LE.Classic` only while the aura stays relevant, not because the ID still
+  exists on later clients.
+- Verify moves with `tests/dump.lua` as for the blacklist.
+
 ## Libraries
 
 Git submodules in `libs/`: `LibStub` (loaded by `libs/init.xml`, every client) and `LibDispel`

@@ -24,6 +24,7 @@ data\[Game]\cooldowns.lua
 data\[Game]\spells.lua
 data\shared\blacklist.lua
 data\shared\cooldowns.lua
+data\shared\spells.lua
 config.lua
 elements\cooldowns.lua
 elements\[Family]\auras.lua
