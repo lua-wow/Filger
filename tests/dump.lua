@@ -74,7 +74,7 @@ local function build(game, class)
     for _, file in ipairs({ "blacklist", "cooldowns", "spells" }) do
         load(ns, "data/" .. game.name .. "/" .. file .. ".lua")
     end
-    for _, file in ipairs({ "blacklist", "cooldowns" }) do
+    for _, file in ipairs({ "blacklist", "cooldowns", "spells" }) do
         load(ns, "data/shared/" .. file .. ".lua")
     end
     ns.data.Finalize()
