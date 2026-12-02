@@ -37,6 +37,8 @@ local Scale = function(size)
     return mult * math.floor(size / mult + 0.5)
 end
 
+ns.Scale = Scale
+
 function ns.CreateBackdrop(frame, template)
 	if hasUIBackdrop and frame.CreateBackdrop then
 		frame:CreateBackdrop(template)

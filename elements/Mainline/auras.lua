@@ -14,11 +14,12 @@ do
     local AnchorUtil = _G.AnchorUtil
     local AuraContainerSortMethod = _G.AuraContainerSortMethod
     local C_XMLUtil = _G.C_XMLUtil
+    local Enum = _G.Enum
 
     local TEMPLATE = "CustomAuraContainerTemplate"
 
     -- container buttons can only be styled here: once auras are secret, tainted code can't touch them
-    local function CreateButton(element)
+    local function CreateButton(element, showDispelType)
         local size = element.size
         local tooltip = ns.config.general.gametooltip
 
@@ -30,6 +31,20 @@ do
             button:SetDurationCooldown(button.Cooldown)
             button:SetApplicationCount(button.Count)
             button:SetDurationText(button.Time, timeTextOptions)
+
+            -- colored square behind the icon, visible as the backdrop's border
+            if showDispelType then
+                local inset = ns.Scale(ns.config.general.border.size)
+                local dispel = button:CreateTexture(nil, "BACKGROUND")
+                dispel:SetPoint("TOPLEFT", -inset, inset)
+                dispel:SetPoint("BOTTOMRIGHT", inset, -inset)
+                dispel:SetColorTexture(1, 1, 1)
+                button:AddDispelTypeTexture(dispel, {
+                    style = Enum.CustomAuraButtonDispelTypeTextureStyle.PreserveAsset,
+                    showWhenHelpful = true,
+                    showWithoutDispelType = true
+                })
+            end
 
             if tooltip then
                 button:SetTooltipAnchorPoint("ANCHOR_RIGHT")
@@ -71,7 +86,6 @@ do
         container:SetUnit(self.unit)
         self.container = container
 
-        local initializeFrame = CreateButton(self)
         local layout = {
             elementSpacing = self.spacing,
             lineSpacing = self.spacing,
@@ -80,7 +94,10 @@ do
         }
 
         for i, group in ipairs(data.groups) do
-            self:AddGroup(i, group, layout, initializeFrame)
+            -- like Classic: debuffs on friendly units, buffs on hostile ones
+            local isHarmful = group.filter:find("HARMFUL") ~= nil
+            local showDispelType = isHarmful ~= (group.hostile == true)
+            self:AddGroup(i, group, layout, CreateButton(self, showDispelType))
         end
 
         -- private auras (boss mechanics) never reach C_UnitAuras; Blizzard draws them into these anchors
