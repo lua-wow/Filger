@@ -31,6 +31,7 @@ jobs:
             - name: Create PR
               uses: peter-evans/create-pull-request@v8
               with:
+                  token: ${{ secrets.ACTIONS_PR_TOKEN }}
                   branch: toc-bump
                   delete-branch: true
                   commit-message: 'toc: update interface'
