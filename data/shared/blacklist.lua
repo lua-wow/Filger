@@ -253,6 +253,8 @@ local general = {
     [24425] = In(LE.Classic, LE.Classic),                                           -- Spirit of Zandalar
     [11371] = In(LE.Classic, LE.Classic),                                           -- Gift of Arthas
     [355365] = In(LE.Classic, LE.Classic),                                          -- Spirit of Zandalar
+    [16609] = In(LE.Classic, LE.Classic),                                           -- Warchief's Blessing
+    [355366] = In(LE.Classic, LE.Classic),                                          -- Warchief's Blessing
     [16323] = In(LE.Classic, LE.Classic),                                           -- Juju Power
 }
 

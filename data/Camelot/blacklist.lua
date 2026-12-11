@@ -7,6 +7,7 @@ local AddBlacklist = ns.data.AddBlacklist
 --------------------------------------------------
 local data = {
     [1229741] = true,  -- Camp Benefits
+    [1304594] = true,  -- Warchief's Blessing
 
     -- Forever-only IDs of raid buffs (the standard ranks are in data/shared/blacklist.lua)
     [24752] = true,    -- Mark of the Wild (Rank 7)

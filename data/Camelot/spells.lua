@@ -193,6 +193,8 @@ local data = {
         [1310927] = CreateSpellPriority(5),  -- Light's Fury
         [1311015] = CreateSpellPriority(5),  -- Templar's Bulwark
         [20128] = CreateSpellPriority(5),    -- Redoubt
+        [20178] = CreateSpellPriority(5),    -- Reckoning
+        [1326084] = CreateSpellPriority(5),  -- Reckoning
 
         -- Seals
         [21084] = CreateSpellPriority(5),    -- Seal of Righteousness (Rank 1)
