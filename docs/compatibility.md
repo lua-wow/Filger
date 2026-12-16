@@ -56,9 +56,13 @@ One `Filger.toc` serves every client (`## Interface: 11509, 20506, 38002, 50504,
 
 ## Spell data
 
-- An aura listed for both Era and Forever goes in `data/shared/spells.lua`, inside the
-  `if EXPANSION == LE.Classic` block. One that only one of them lists stays in `data/Vanilla/` or
-  `data/Camelot/`: both are expansion 0, and Forever's DB2 also has Era-only (SoD, remastered) IDs.
+- Class auras are listed per client in `data/<Game>/spells.lua`, even when IDs repeat across
+  clients: spells change between patches, and the list means different things per family
+  (Forever: the PLAYER_AURAS whitelist; classic family: priorities only).
+- Item and enchant auras (`["ALL"]`) listed for both Era and Forever go in `data/shared/spells.lua`,
+  inside the `if EXPANSION == LE.Classic` block. One that only one of them lists stays in
+  `data/Vanilla/` or `data/Camelot/`: both are expansion 0, and Forever's DB2 also has Era-only
+  (SoD, remastered) IDs.
 - Gate whole tables with `if` blocks, not rows: `In(...) and CreateSpellPriority(...)` would
   store `false`.
 - Extend a range past `LE.Classic` only while the aura stays relevant, not because the ID still

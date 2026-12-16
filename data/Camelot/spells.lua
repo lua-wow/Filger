@@ -84,6 +84,10 @@ local data = {
         [467088] = CreateSpellPriority(5),   -- Astral Power
         [1226127] = CreateSpellPriority(5),  -- Savage Flurry
         [1213190] = CreateSpellPriority(5),  -- Animal Fury
+        [417141] = CreateSpellPriority(5),   -- Berserk
+        [408024] = CreateSpellPriority(5),   -- Survival Instincts
+        [417157] = CreateSpellPriority(5),   -- Starsurge
+        [407988] = CreateSpellPriority(5),   -- Savage Roar
     },
     ["HUNTER"] = {
         -- Defensives
@@ -103,6 +107,11 @@ local data = {
         [23721] = CreateSpellPriority(5),    -- Arcane Infused
         [467446] = CreateSpellPriority(5),   -- Arcane Infused
         [467331] = CreateSpellPriority(5),   -- Clever Strikes
+        [1310726] = CreateSpellPriority(5),  -- Expose Prey
+        [415320] = CreateSpellPriority(5),   -- Flanking Strike
+        [409396] = CreateSpellPriority(5),   -- Kill Command
+        [415362] = CreateSpellPriority(5),   -- Raptor Fury
+        [428726] = CreateSpellPriority(5),   -- Focus Fire
     },
     ["MAGE"] = {
         -- Defensives
@@ -167,6 +176,9 @@ local data = {
         [1300176] = CreateSpellPriority(5),  -- Arcane Blast
         [1300177] = CreateSpellPriority(5),  -- Arcane Blast
         [22008] = CreateSpellPriority(5),    -- Netherwind Focus
+        [425124] = CreateSpellPriority(5),   -- Arcane Surge
+        [428878] = CreateSpellPriority(5),   -- Balefire Bolt
+        [1326891] = CreateSpellPriority(5),  -- Frigid Power
     },
     ["PALADIN"] = {
         -- Defensives
@@ -249,6 +261,10 @@ local data = {
         [53672] = CreateSpellPriority(5),    -- Infusion of Light
         [437063] = CreateSpellPriority(5),   -- Infusion of Light
         [1213415] = CreateSpellPriority(5),  -- Shielded in Righteousness
+        [1311033] = CreateSpellPriority(5),  -- Iron Creed
+        [1328551] = CreateSpellPriority(5),  -- Shieldsworn
+        [407805] = CreateSpellPriority(5),   -- Sacrifice Redeemed
+        [428912] = CreateSpellPriority(5),   -- Light's Grace
     },
     ["PRIEST"] = {
         -- Defensives
@@ -315,6 +331,7 @@ local data = {
         [467543] = CreateSpellPriority(5),   -- Deliverance
         [1284536] = CreateSpellPriority(5),  -- Holy Purpose
         [456549] = CreateSpellPriority(5),   -- Melting Faces
+        [431666] = CreateSpellPriority(5),   -- Surge of Light
     },
     ["ROGUE"] = {
         -- Defensives
@@ -338,6 +355,13 @@ local data = {
         [1241810] = CreateSpellPriority(5),  -- Cutthroat
         [457342] = CreateSpellPriority(5),   -- Clearcasting
         [467735] = CreateSpellPriority(5),   -- Clearcasting
+        [400012] = CreateSpellPriority(5),   -- Blade Dance
+        [424919] = CreateSpellPriority(5),   -- Main Gauche
+        [462752] = CreateSpellPriority(5),   -- Main Gauche
+        [14183] = CreateSpellPriority(5),    -- Premeditation
+        [1329285] = CreateSpellPriority(5),  -- Boot Knife
+        [1310703] = CreateSpellPriority(5),  -- Venom
+        [1218154] = CreateSpellPriority(5),  -- Strikes of the Sinister
     },
     ["SHAMAN"] = {
         -- Defensives
@@ -363,6 +387,8 @@ local data = {
         [467880] = CreateSpellPriority(5),   -- Stormfury
         [1227088] = CreateSpellPriority(5),  -- Swiftearth
         [1233835] = CreateSpellPriority(5),  -- Thunder and Lava
+        [425336] = CreateSpellPriority(5),   -- Rage of the Farseer
+        [30165] = CreateSpellPriority(5),    -- Elemental Devastation
     },
     ["WARLOCK"] = {
         -- Defensives
@@ -392,6 +418,8 @@ local data = {
         [457558] = CreateSpellPriority(5),   -- Fire Trance
         [457643] = CreateSpellPriority(5),   -- Soul Fire!
         [450013] = CreateSpellPriority(5),   -- Shadow Spark
+        [412800] = CreateSpellPriority(5),   -- Dance of the Wicked
+        [426195] = CreateSpellPriority(5),   -- Vengeance
     },
     ["WARRIOR"] = {
         -- Defensives
@@ -419,6 +447,9 @@ local data = {
         [413399] = CreateSpellPriority(5),   -- Blood Surge
         [426969] = CreateSpellPriority(5),   -- Taste for Blood
         [426979] = CreateSpellPriority(5),   -- Sword and Board
+        [402913] = CreateSpellPriority(5),   -- Enraged Regeneration
+        [1329555] = CreateSpellPriority(5),  -- Reckless Swings
+        [402906] = CreateSpellPriority(5),   -- Flagellation
     },
     ["ALL"] = {
         -- Items: procs
