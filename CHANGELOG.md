@@ -7,6 +7,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [5.8.0] - 2026-12-20
+
+### Added
+
+-   Classic Era and Mists player auras: class buffs, defensives and procs
+-   More Classic Forever class procs in player auras, including Paladin Reckoning
+
+### Changed
+
+-   Warchief's Blessing hidden on Classic Era and Classic Forever
+-   Retail interface updated to 12.1.7
+
 ### Fixed
 
 -   Dispel border colors missing on Retail and Classic Forever
